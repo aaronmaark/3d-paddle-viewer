@@ -284,6 +284,24 @@
       const row=tbody.insertRow(),name=make('th','',dimension&&hasModeledDimensions?label+' (viewer scale)':label);name.scope='row';row.append(name);
       for(const id of selected)row.insertCell().textContent=display(entry(id)[key],unit);
     }
+    const manufacturerRows=[
+      ['Swingweight (manufacturer)','swing',''],
+      ['Twistweight (manufacturer)','twist',''],
+      ['Spin (manufacturer)','spin','RPM']
+    ];
+    for(const [label,key,unit] of manufacturerRows){
+      if(!selected.some(id=>entry(id).manufacturerMeasurements?.[key]!=null))continue;
+      const row=tbody.insertRow(),name=make('th','',label);name.scope='row';row.append(name);
+      for(const id of selected){
+        const measurement=entry(id).manufacturerMeasurements;
+        const cell=row.insertCell();
+        if(measurement?.[key]!=null && measurement.source){
+          const source=link(display(measurement[key],unit),measurement.source);
+          source.setAttribute('aria-label',label+' for '+short(id)+', '+source.textContent+'; view manufacturer source');
+          cell.append(source);
+        }else cell.textContent='—';
+      }
+    }
     const sources=make('div','spec-links');
     for(const id of selected){
       const m=entry(id);

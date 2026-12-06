@@ -110,7 +110,12 @@ window.PADDLE_LAB_CATALOG = {
     "weight": "8.0–8.3 oz",
     "weightSource": "https://11six24.com/products/pegasus-power-2",
     "weightAttribution": "11SIX24 published range",
-    "handleToBandMm": 139.7
+    "handleToBandMm": 139.7,
+    "manufacturerMeasurements": {
+      "swing": "105–110",
+      "twist": "7–7.25",
+      "source": "https://11six24.com/pages/paddle-shape-guide"
+    }
   },
   "spitfire-w": {
     "name": "Spartus Spitfire Widebody",
@@ -129,7 +134,13 @@ window.PADDLE_LAB_CATALOG = {
     "weight": "7.9 ± 0.2 oz",
     "weightSource": "https://gospartus.com/products/spitfire-standard",
     "weightAttribution": "Spartus published specification",
-    "handleToBandMm": 142.5
+    "handleToBandMm": 142.5,
+    "manufacturerMeasurements": {
+      "swing": "107",
+      "twist": "7.4",
+      "spin": "2,100+",
+      "source": "https://gospartus.com/products/spitfire-standard"
+    }
   },
   "flash-ft": {
     "name": "Vatic Pro V-Sol Tour Flash FT",
@@ -164,7 +175,12 @@ window.PADDLE_LAB_CATALOG = {
     "weight": "8.0–8.3 oz",
     "weightSource": "https://us.sixzeropickleball.com/products/coral-pro?variant=51301320360221",
     "weightAttribution": "Six Zero, shape-specific Coral Pro 16 mm specifications",
-    "handleToBandMm": 136
+    "handleToBandMm": 136,
+    "manufacturerMeasurements": {
+      "swing": "110",
+      "twist": "7.1",
+      "source": "https://us.sixzeropickleball.com/products/coral-pro?variant=51301320360221"
+    }
   },
   "j3cr": {
     "name": "Honolulu Pickleball Co. J3CR Blue Grit",
@@ -202,7 +218,12 @@ window.PADDLE_LAB_CATALOG = {
     "weight": "7.8–8.0 oz",
     "weightSource": "https://markpickleball.com/products/unmarked-2026",
     "weightAttribution": "MARK published range",
-    "handleToBandMm": 146.05
+    "handleToBandMm": 146.05,
+    "manufacturerMeasurements": {
+      "swing": "112–115",
+      "twist": "6.0–6.4",
+      "source": "https://markpickleball.com/products/unmarked-2026?variant=52215104438574"
+    }
   },
   "rush": {
     "name": "Pickle Poppers Pop N Rush Elongated",
@@ -354,7 +375,12 @@ window.PADDLE_LAB_CATALOG = {
     "weight": "8.0–8.3 oz",
     "weightSource": "https://us.sixzeropickleball.com/products/coral-pro?variant=67746009547037",
     "weightAttribution": "Six Zero, shape-specific Coral Pro 16 mm specifications",
-    "handleToBandMm": 134
+    "handleToBandMm": 134,
+    "manufacturerMeasurements": {
+      "swing": "114",
+      "twist": "6.70",
+      "source": "https://us.sixzeropickleball.com/products/coral-pro?variant=67746009547037"
+    }
   },
   "coral-e": {
     "name": "Six Zero Coral Pro Elongated",
@@ -373,7 +399,12 @@ window.PADDLE_LAB_CATALOG = {
     "weight": "8.0–8.3 oz",
     "weightSource": "https://us.sixzeropickleball.com/products/coral-pro?variant=51301320392989",
     "weightAttribution": "Six Zero, shape-specific Coral Pro 16 mm specifications",
-    "handleToBandMm": 144
+    "handleToBandMm": 144,
+    "manufacturerMeasurements": {
+      "swing": "117",
+      "twist": "5.9",
+      "source": "https://us.sixzeropickleball.com/products/coral-pro?variant=51301320392989"
+    }
   },
   "spitfire-e": {
     "name": "Spartus Spitfire Elongated",
@@ -392,7 +423,13 @@ window.PADDLE_LAB_CATALOG = {
     "weight": "7.85 ± 0.2 oz",
     "weightSource": "https://gospartus.com/products/spitfire-elongated",
     "weightAttribution": "Spartus published specification",
-    "handleToBandMm": 142.5
+    "handleToBandMm": 142.5,
+    "manufacturerMeasurements": {
+      "swing": "116",
+      "twist": "6.2",
+      "spin": "2,100+",
+      "source": "https://gospartus.com/products/spitfire-elongated"
+    }
   },
   "inferno2": {
     "name": "LUZZ Pro 4 Inferno 2 M1 Dawn",
@@ -519,7 +556,12 @@ window.PADDLE_LAB_CATALOG = {
     "weight": "8.0–8.2 oz",
     "weightSource": "https://808pickle.com/collections/frontpage/products/j6cr-m-105-crystal-blue%E2%84%A2-endurance-surface%E2%84%A2-pre-order",
     "weightAttribution": "Honolulu Pickleball Co. published specifications",
-    "handleToBandMm": 143.2
+    "handleToBandMm": 143.2,
+    "manufacturerMeasurements": {
+      "swing": "111–116",
+      "twist": "6.2–6.7",
+      "source": "https://808pickle.com/collections/frontpage/products/j6cr-m-105-crystal-blue%E2%84%A2-endurance-surface%E2%84%A2-pre-order"
+    }
   },
   "j6cr": {
     "name": "Honolulu Pickleball Co. J6CR Blue Grit",
@@ -538,7 +580,12 @@ window.PADDLE_LAB_CATALOG = {
     "weight": "8.0–8.2 oz",
     "weightSource": "https://808pickle.com/products/j6cr-crystal-blue-endurance-surface%E2%84%A2-pre-order",
     "weightAttribution": "Honolulu Pickleball Company, Crystal Blue Endurance Surface",
-    "handleToBandMm": 146.5
+    "handleToBandMm": 146.5,
+    "manufacturerMeasurements": {
+      "swing": "111–116",
+      "twist": "6.2–6.7",
+      "source": "https://808pickle.com/products/j6cr-crystal-blue-endurance-surface%E2%84%A2-pre-order"
+    }
   },
   "j2cr": {
     "name": "Honolulu Pickleball Co. J2CR Long Handle Blue Grit",
@@ -595,7 +642,12 @@ window.PADDLE_LAB_CATALOG = {
     "weight": "8.0–8.3 oz",
     "weightSource": "https://11six24.com/products/vapor-power-2",
     "weightAttribution": "11SIX24 published specifications",
-    "handleToBandMm": 134
+    "handleToBandMm": 134,
+    "manufacturerMeasurements": {
+      "swing": "108–112",
+      "twist": "6.6–6.8",
+      "source": "https://11six24.com/pages/paddle-shape-guide"
+    }
   },
   "hurache": {
     "name": "11SIX24 Hurache-X Power 2",
@@ -614,7 +666,12 @@ window.PADDLE_LAB_CATALOG = {
     "weight": "8.0–8.3 oz",
     "weightSource": "https://11six24.com/products/hurache-x-power-2",
     "weightAttribution": "11SIX24 published specifications",
-    "handleToBandMm": 148
+    "handleToBandMm": 148,
+    "manufacturerMeasurements": {
+      "swing": "114–118",
+      "twist": "6.25–6.5",
+      "source": "https://11six24.com/pages/paddle-shape-guide"
+    }
   },
   "ultre": {
     "name": "11SIX24 Ultré Power 2",
@@ -633,7 +690,12 @@ window.PADDLE_LAB_CATALOG = {
     "weight": "7.9–8.2 oz",
     "weightSource": "https://11six24.com/products/ultre-power-2",
     "weightAttribution": "11SIX24 published specifications",
-    "handleToBandMm": 137
+    "handleToBandMm": 137,
+    "manufacturerMeasurements": {
+      "swing": "108–112",
+      "twist": "6.6–6.8",
+      "source": "https://11six24.com/pages/paddle-shape-guide"
+    }
   },
   "jelly": {
     "name": "11SIX24 Ultré Jelly Bean 2",
@@ -652,7 +714,12 @@ window.PADDLE_LAB_CATALOG = {
     "weight": "8.0–8.3 oz",
     "weightSource": "https://11six24.com/products/ultre-jelly-bean-2",
     "weightAttribution": "11SIX24 published specifications",
-    "handleToBandMm": 136
+    "handleToBandMm": 136,
+    "manufacturerMeasurements": {
+      "swing": "116–120",
+      "twist": "6.6–6.7",
+      "source": "https://11six24.com/pages/jelly-bean-2"
+    }
   },
   "echo-hyb": {
     "name": "Enhance MPP Echo Hybrid",
@@ -820,7 +887,12 @@ window.PADDLE_LAB_CATALOG = {
     "thumbnail": "images/pegasus-jelly2-front-view.webp",
     "handleToBandMm": 138.05,
     "modelNotes": "Cornflower Blue factory colorway. HexGrit face with a carbon, fiberglass and carbon layup. The reverse uses the front artwork. Guard depth and hidden heel details are estimated.",
-    "circumference": "4.125 in"
+    "circumference": "4.125 in",
+    "manufacturerMeasurements": {
+      "swing": "109–112",
+      "twist": "7.1–7.3",
+      "source": "https://11six24.com/pages/jelly-bean-2"
+    }
   },
   "cmd-wb": {
     "brand": "Volair",
@@ -944,7 +1016,12 @@ window.PADDLE_LAB_CATALOG = {
     "thumbnail": "images/11six24-vapor-jelly-bean-2-front-view.webp",
     "handleToBandMm": 138.27,
     "modelNotes": "Island Punch colorway. EMA foam and HexGrit face. The reverse uses the front artwork. Guard depth and hidden heel details are estimated.",
-    "circumference": "4.125 in"
+    "circumference": "4.125 in",
+    "manufacturerMeasurements": {
+      "swing": "114–117",
+      "twist": "6.6–6.9",
+      "source": "https://11six24.com/pages/jelly-bean-2"
+    }
   },
   "enhance-mpp-turbo-armorgrit-elongated": {
     "brand": "Enhance",
@@ -1016,7 +1093,12 @@ window.PADDLE_LAB_CATALOG = {
     "thumbnail": "images/loco-original-hyb-front-view.webp",
     "handleToBandMm": 137.84,
     "modelNotes": "First-generation Loco in Azul, with UV print on raw T700 carbon, fiberglass underlayer and dual-density EPP/EVA core. Rail color is sampled from the photographed lower shoulder; hidden side markings are unverified. The reverse uses the front artwork. Guard depth and hidden heel details are estimated.",
-    "circumference": "4.25 in"
+    "circumference": "4.25 in",
+    "manufacturerMeasurements": {
+      "swing": "112–115",
+      "twist": "6.65",
+      "source": "https://asia.bnbpickleball.com/products/loco-16mm-pickleball-paddle-elongated"
+    }
   },
   "hurache-jb2": {
     "brand": "11SIX24",
@@ -1034,7 +1116,12 @@ window.PADDLE_LAB_CATALOG = {
     "thumbnail": "images/hurache-jb2-front-view.webp",
     "handleToBandMm": 150.88,
     "modelNotes": "Cosmic Grape with HexGrit face and EMA foam core. Weight range corroborated by the manufacturer’s paddle shape guide. Sidewall reuses the two-tone Cosmic Grape treatment visible on a different Jelly Bean 2 shape in the factory group photograph. Exact motif positions and hidden lettering are estimates. The reverse uses the front artwork. Guard depth and hidden heel details are estimated.",
-    "circumference": "4.125 in"
+    "circumference": "4.125 in",
+    "manufacturerMeasurements": {
+      "swing": "114–117",
+      "twist": "6.1–6.3",
+      "source": "https://11six24.com/pages/jelly-bean-2"
+    }
   },
   "zen-splus": {
     "brand": "Pickleball Apes",
@@ -1106,7 +1193,12 @@ window.PADDLE_LAB_CATALOG = {
     "thumbnail": "images/loco-original-e-front-view.webp",
     "handleToBandMm": 144.17,
     "modelNotes": "Original Loco, tan grip and champagne guard. T700 carbon, UV-printed graphics, dual-density EPP/EVA core, octagonal grip. The reverse uses the front artwork. Guard depth and hidden heel details are estimated.",
-    "circumference": "4.25 in"
+    "circumference": "4.25 in",
+    "manufacturerMeasurements": {
+      "swing": "118–120",
+      "twist": "6.28",
+      "source": "https://asia.bnbpickleball.com/products/loco-16mm-pickleball-paddle-elongated"
+    }
   },
   "glider26": {
     "brand": "LUZZ",
@@ -1124,7 +1216,12 @@ window.PADDLE_LAB_CATALOG = {
     "thumbnail": "images/glider26-front-view.webp",
     "handleToBandMm": 141.52,
     "modelNotes": "Glider 2026 original pink finish. 984-Aero grit, polypropylene honeycomb. Symmetric side color transition estimated from the manufacturer front and oblique photos. The reverse uses the front artwork. Guard depth and hidden heel details are estimated.",
-    "circumference": "4.13 in"
+    "circumference": "4.13 in",
+    "manufacturerMeasurements": {
+      "swing": "111 ± 3",
+      "twist": "6.4 ± 0.1",
+      "source": "https://luzzpickleball.com/products/luzz-glider-2026"
+    }
   },
   "coral-original-h": {
     "brand": "Six Zero",
@@ -1178,7 +1275,12 @@ window.PADDLE_LAB_CATALOG = {
     "thumbnail": "images/loco-original-s-front-view.webp",
     "handleToBandMm": 140.21,
     "modelNotes": "Original Loco Standard with tan wrap and champagne rail. T700 carbon, UV-printed graphics, EPP/EVA foam, octagonal grip. The reverse uses the front artwork. Guard depth and hidden heel details are estimated.",
-    "circumference": "4.25 in"
+    "circumference": "4.25 in",
+    "manufacturerMeasurements": {
+      "swing": "108–110",
+      "twist": "7.3",
+      "source": "https://asia.bnbpickleball.com/products/loco-16mm-pickleball-paddle-elongated"
+    }
   },
   "pressure-x-8e-h": {
     "brand": "Gearbox",
@@ -1250,7 +1352,12 @@ window.PADDLE_LAB_CATALOG = {
     "thumbnail": "images/j6cr-original-front-view.webp",
     "handleToBandMm": 143.99,
     "modelNotes": "Original carbon/fiberglass J6CR, white variant. Listed handle includes the tapered area above the rubber band. Modeled butt-to-band endpoint measured independently. Reverse artwork inferred. The reverse uses the front artwork. Guard depth and hidden heel details are estimated.",
-    "circumference": "4.125 in"
+    "circumference": "4.125 in",
+    "manufacturerMeasurements": {
+      "swing": "111–116",
+      "twist": "6.2–6.7",
+      "source": "https://808pickle.com/products/j6cr"
+    }
   },
   "veyra-e": {
     "brand": "Paddletek",
@@ -1286,7 +1393,12 @@ window.PADDLE_LAB_CATALOG = {
     "thumbnail": "images/draco-op-h-front-view.webp",
     "handleToBandMm": 148.59,
     "modelNotes": "GripNotGrit-treated carbon/fiberglass/carbon face and black grip. The hybrid oblique supplies a molded rail gradient, pale blue at the crown fading to off-white at the shoulders. Opposite rail and reverse artwork inferred. The reverse uses the front artwork. Guard depth and hidden heel details are estimated.",
-    "circumference": "4.125 in"
+    "circumference": "4.125 in",
+    "manufacturerMeasurements": {
+      "swing": "112",
+      "twist": "6.7",
+      "source": "https://www.gherkinusa.com/products/draco-op"
+    }
   },
   "spartus-p1-standard": {
     "brand": "Spartus",
@@ -1700,7 +1812,12 @@ window.PADDLE_LAB_CATALOG = {
     "thumbnail": "images/draco-e-front-view.webp",
     "handleToBandMm": 146.68,
     "modelNotes": "Original Draco E in mint, with a 16 mm nanocellular polymer core and CFC face. Mint sidewall and molded black Gherkin heel are visible in the manufacturer’s detail photographs. The reverse uses the front artwork. Guard depth and hidden heel details are estimated.",
-    "circumference": "4.125 in"
+    "circumference": "4.125 in",
+    "manufacturerMeasurements": {
+      "swing": "113",
+      "twist": "6.4",
+      "source": "https://www.gherkinusa.com/products/draco-e"
+    }
   },
   "coral-original-e": {
     "brand": "Six Zero",
@@ -1861,7 +1978,12 @@ window.PADDLE_LAB_CATALOG = {
     "thumbnail": "images/draco-h-front-view.webp",
     "handleToBandMm": 148.59,
     "modelNotes": "Original Draco with its carbon/fiberglass/carbon face and pale blue rail. The rim and butt-cap artwork are sampled from the official stock photos. The reverse face repeats the front. The reverse uses the front artwork. Guard depth and hidden heel details are estimated.",
-    "circumference": "4.125 in"
+    "circumference": "4.125 in",
+    "manufacturerMeasurements": {
+      "swing": "111",
+      "twist": "6.6",
+      "source": "https://www.gherkinusa.com/products/draco"
+    }
   },
   "honeyfoam": {
     "brand": "Paddletek",
@@ -1933,7 +2055,12 @@ window.PADDLE_LAB_CATALOG = {
     "thumbnail": "images/j2nf-front-view.webp",
     "handleToBandMm": 131.26,
     "modelNotes": "Standard 5.5-inch handle with gray grip. The manufacturer includes the tapered neck in its handle measurement. The visible top of the collar sets the modeled grip length. Unpictured reverse graphics and edge detail are inferred. The reverse uses the front artwork. Guard depth and hidden heel details are estimated.",
-    "circumference": "4.125 in"
+    "circumference": "4.125 in",
+    "manufacturerMeasurements": {
+      "swing": "110–114",
+      "twist": "7",
+      "source": "https://808pickle.com/collections/demo-paddles/products/sword-shield-j2nf-demo"
+    }
   },
   "enhance-duo-elongated": {
     "brand": "Enhance",
@@ -2005,7 +2132,12 @@ window.PADDLE_LAB_CATALOG = {
     "thumbnail": "images/gherkin-draco-op-elongated-front-view.webp",
     "handleToBandMm": 146.68,
     "modelNotes": "NCP floating foam core with carbon and fiberglass GripNotGrit face. The pale green guard fades to white on the lower shoulders. The reverse uses the front artwork. Guard depth and hidden heel details are estimated.",
-    "circumference": "4.125 in"
+    "circumference": "4.125 in",
+    "manufacturerMeasurements": {
+      "swing": "114",
+      "twist": "6.4",
+      "source": "https://www.gherkinusa.com/products/draco-op"
+    }
   },
   "vatic-pro-v-sol-pro-bloom": {
     "brand": "Vatic Pro",
